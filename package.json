@@ -1,0 +1,16 @@
+{
+  "name": "skillbridge",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "setup": "npm --prefix frontend ci && npm --prefix backend ci",
+    "dev": "npm --prefix backend run dev",
+    "build": "npm run build:frontend && npm run build:backend",
+    "build:frontend": "npm --prefix frontend run build",
+    "build:backend": "npm --prefix backend run build",
+    "start": "npm --prefix backend start",
+    "preview": "npm --prefix frontend run preview",
+    "lint": "npm --prefix frontend run lint && npm --prefix backend run lint",
+    "clean": "node -e \"const fs=require('node:fs');for(const dir of ['frontend/dist','backend/dist'])fs.rmSync(dir,{recursive:true,force:true})\""
+  }
+}

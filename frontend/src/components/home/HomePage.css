@@ -1,0 +1,121 @@
+.sb-home {
+  --sb-ink: #203f32;
+  --sb-teal: #28684c;
+  --sb-teal-hover: #20523d;
+  min-height: 100vh;
+  color: var(--sb-ink);
+  background: #faf9f5;
+}
+.sb-home-container { width: min(100% - 64px, 1240px); margin-inline: auto; }
+.sb-home-header { position: sticky; top: 0; z-index: 20; background: white; border-bottom: 1px solid #e1e7df; }
+.sb-home-nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.sb-home-links { display: flex; align-items: center; margin-left: auto; }
+.sb-home-links a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 7px; text-decoration: none; color: #354e40; font-size: 15px; font-weight: 650; }
+.sb-home-links a:hover { color: var(--sb-teal); background: #eff4ec; }
+.sb-home-signin { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 18px; border: 1px solid #adc3b0; border-radius: 8px; background: white; color: var(--sb-teal); font-size: 15px; font-weight: 700; flex-shrink: 0; }
+.sb-home-signin:hover { background: #edf4eb; border-color: var(--sb-teal); }
+.sb-home-hero { position: relative; overflow: hidden; border-bottom: 1px solid #d3e0d2; background: radial-gradient(ellipse at 88% 14%, #c1dfcc 0%, transparent 42%), radial-gradient(ellipse at 0 100%, #ecdfc8 0%, transparent 44%), linear-gradient(115deg, #f6f1e6, #e7efe1 50%, #cfe6d8); }
+.sb-home-hero::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(#64876b33 1px, transparent 1px); background-size: 24px 24px; mask-image: linear-gradient(90deg, transparent 35%, #000); pointer-events: none; }
+.sb-home-hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 52px); align-items: center; min-height: 545px; padding-block: 52px 60px; }
+.sb-home-eyebrow { display: inline-flex; align-items: center; gap: 9px; color: #365d44; font-size: 11px; font-weight: 750; letter-spacing: .09em; text-transform: uppercase; }
+.sb-home-eyebrow span { width: 8px; height: 8px; border-radius: 50%; background: #397b50; box-shadow: 0 0 0 4px #d8e6cf; }
+.sb-home-hero-copy h1 { max-width: 650px; margin: 20px 0; font-size: clamp(3.0rem, 5vw, 4.45rem); line-height: 1.06; font-weight: 780; letter-spacing: -.055em; color: #203f32; }
+.sb-home-hero-copy h1 span { color: var(--sb-teal); }
+.sb-home-lead { max-width: 570px; margin: 0; color: #455d50; font-size: clamp(16px, 1.4vw, 19px); line-height: 1.7; }
+.sb-home-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+.sb-home-actions .sb-button { min-height: 50px; border-radius: 8px; padding-inline: 20px; }
+.sb-home-secondary { background: #ffffffa8; border-color: #a8beac; color: #355d45; }
+.sb-home-secondary:hover { background: white; border-color: var(--sb-teal); }
+.sb-home-preview { position: relative; min-width: 0; min-height: 390px; display: grid; place-items: center; isolation: isolate; }
+.sb-home-orbit { position: absolute; width: 78%; aspect-ratio: 1; border: 1px solid #6e947b61; border-radius: 50%; z-index: -1; }
+.sb-home-orbit-inner { width: 64%; border-color: #6e947b40; }
+.sb-home-mock { width: 83%; background: #fff; border: 1px solid #eff3ed; border-radius: 15px; padding: 18px; box-shadow: 0 20px 44px #344f3225; transform: rotate(-2deg); }
+.sb-home-mock-bar { padding-bottom: 12px; border-bottom: 1px solid #e4ebe2; display: flex; align-items: center; gap: 8px; color: #274838; font-size: 13px; font-weight: 750; }
+.sb-home-mock-mark { width: 29px; height: 29px; border-radius: 7px; background: var(--sb-teal); color: white; display: grid; place-items: center; flex-shrink: 0; }
+.sb-home-mock-caption { margin-left: auto; color: #657b6d; font-size: 10px; font-weight: 550; white-space: nowrap; }
+.sb-home-mock-content { padding-top: 16px; }
+.sb-home-mock-content h2 { margin: 0 0 3px; font-size: clamp(19px, 2vw, 24px); line-height: 1.25; font-weight: 750; letter-spacing: -.035em; }
+.sb-home-mock-content > p { margin: 0; font-size: 12px; color: #687b6d; }
+.sb-home-preview-chart { height: 105px; margin-block: 14px; background: linear-gradient(#e6efdf, #f7faf5); border: 1px solid #e5ede2; border-radius: 8px; overflow: hidden; }
+.sb-home-preview-chart svg { width: 100%; height: 100%; display: block; }
+.sb-home-preview-row { display: flex; gap: 10px; align-items: center; padding: 10px 0; border-top: 1px solid #e9eee7; color: #294332; }
+.sb-home-preview-row > div { flex: 1; min-width: 0; }
+.sb-home-preview-row strong { font-size: 13px; line-height: 1.35; font-weight: 650; }
+.sb-home-preview-icon { display: grid; place-items: center; width: 33px; height: 33px; flex-shrink: 0; border-radius: 7px; background: #e3efdd; color: #31684a; }
+.sb-home-preview-track { height: 5px; background: #e5eee4; border-radius: 4px; margin-top: 5px; overflow: hidden; }
+.sb-home-preview-track > span { display: block; height: 100%; border-radius: inherit; background: #51855e; }
+.sb-home-preview-note { position: absolute; display: flex; align-items: center; gap: 9px; padding: 9px 12px; background: white; border: 1px solid #dce8dc; box-shadow: 0 9px 24px #304e3022; border-radius: 9px; color: #2b4d38; font-size: 13px; font-weight: 650; }
+.sb-home-note-review { top: -3%; right: 0; }
+.sb-home-note-career { bottom: -2%; left: 0; }
+.sb-home-roles { padding-block: 54px 60px; background: #faf8f1; scroll-margin-top: 82px; }
+.sb-home-section-heading { max-width: 640px; margin: 0 auto 29px; text-align: center; }
+.sb-home-section-heading h2 { margin: 0; color: var(--sb-ink); font-size: clamp(1.9rem, 3.2vw, 2.55rem); font-weight: 750; letter-spacing: -.04em; line-height: 1.2; }
+.sb-home-section-heading p { margin: 10px 0 0; color: #596a5e; font-size: 16px; line-height: 1.6; }
+.sb-home-role-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; align-items: stretch; }
+.sb-home-role { min-width: 0; padding: 24px; border: 1px solid; border-radius: 12px; background: #f0f6ec; display: flex; flex-direction: column; scroll-margin-top: 90px; }
+.sb-home-role-students { border-color: #c9dec7; background: linear-gradient(145deg, #f3f8ef, #e5efe0); --role-accent: #326341; --role-icon: #d5e7cf; }
+.sb-home-role-faculty { border-color: #e4d4b9; background: linear-gradient(145deg, #fcf6ea, #f3e8d7); --role-accent: #795c32; --role-icon: #ecdec1; }
+.sb-home-role-industry { border-color: #d9cfe5; background: linear-gradient(145deg, #f7f3fa, #eae4f2); --role-accent: #624b83; --role-icon: #e0d5ed; }
+.sb-home-role-icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 10px; background: var(--role-icon); color: var(--role-accent); }
+.sb-home-role h3 { margin: 16px 0 8px; color: var(--sb-ink); font-size: 21px; line-height: 1.3; font-weight: 740; letter-spacing: -.025em; }
+.sb-home-role p { margin: 0; font-size: 15px; color: #52645a; line-height: 1.6; flex: 1; }
+.sb-home-role ul { display: grid; gap: 8px; list-style: none; margin: 16px 0 0; padding: 14px 0 0; border-top: 1px solid #47604b25; font-size: 13px; line-height: 1.45; color: #344b3c; }
+.sb-home-role li { display: flex; align-items: flex-start; gap: 8px; }
+.sb-home-role li svg { flex-shrink: 0; color: var(--role-accent); margin-top: 2px; }
+.sb-home-role-action { margin-top: 24px; display: flex; justify-content: center; }
+.sb-home-role-action .sb-button { border-radius: 8px; }
+.sb-home-footer { border-top: 1px solid #dce5da; background: white; }
+.sb-home-footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-block: 22px; }
+.sb-home-footer-inner > p { font-size: 14px; color: #5c6d61; }
+.sb-home-footer-link { display: inline-flex; align-items: center; gap: 7px; color: var(--sb-teal); background: transparent; font-size: 14px; font-weight: 650; }
+.sb-home-footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1050px) {
+  .sb-home-container { width: min(100% - 48px, 1240px); }
+  .sb-home-hero-grid { gap: 28px; min-height: 510px; }
+  .sb-home-preview { min-height: 365px; }
+  .sb-home-role { padding: 20px; }
+}
+@media (max-width: 760px) {
+  .sb-home-container { width: min(100% - 32px, 1240px); }
+  .sb-home-nav { min-height: 66px; gap: 10px; }
+  .sb-home-links a { padding: 8px; font-size: 13px; gap: 5px; }
+  .sb-home-links a svg { width: 16px; }
+  .sb-home-signin { padding: 9px 12px; font-size: 13px; }
+  .sb-home-hero-grid { grid-template-columns: minmax(0,1fr); gap: 24px; min-height: 0; padding-block: 36px 30px; }
+  .sb-home-hero-copy h1 { max-width: 570px; font-size: clamp(2.65rem, 8vw, 4rem); margin: 14px 0; }
+  .sb-home-preview { min-height: 330px; width: min(100%, 530px); margin-inline: auto; }
+  .sb-home-mock { width: 83%; padding: 14px; }
+  .sb-home-preview-chart { height: 85px; }
+  .sb-home-preview-note { font-size: 11px; padding: 7px 9px; }
+  .sb-home-roles { padding-block: 40px 44px; scroll-margin-top: 68px; }
+  .sb-home-role-grid { grid-template-columns: minmax(0,1fr); gap: 14px; }
+  .sb-home-footer-inner { flex-wrap: wrap; }
+}
+@media (max-width: 430px) {
+  .sb-home-nav { gap: 5px; }
+  .sb-home-nav .sb-brand { gap: 6px; }
+  .sb-home-nav .sb-brand-mark { width: 32px; height: 32px; border-radius: 8px; }
+  .sb-home-nav .sb-brand-mark svg { width: 20px; }
+  .sb-home-nav .sb-brand-name { font-size: 18px; }
+  .sb-home-links a { padding: 7px 5px; font-size: 12px; }
+  .sb-home-links a svg { display: none; }
+  .sb-home-signin { padding: 8px; gap: 4px; }
+  .sb-home-signin svg { width: 14px; }
+  .sb-home-preview { min-height: 300px; }
+  .sb-home-mock { width: 88%; }
+  .sb-home-preview-note { padding: 6px 8px; }
+  .sb-home-preview-note .sb-home-preview-icon { width: 24px; height: 24px; }
+  .sb-home-preview-note .sb-home-preview-icon svg { width: 15px; }
+  .sb-home-note-review { top: -5%; }
+  .sb-home-note-career { bottom: -4%; }
+  .sb-home-footer-inner > p { order: 3; width: 100%; }
+}
+@media (max-width: 345px) {
+  .sb-home-nav .sb-brand-name { font-size: 16px; }
+  .sb-home-nav .sb-brand-mark { width: 28px; height: 28px; }
+  .sb-home-links a { font-size: 11px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.sb-home) { scroll-behavior: smooth; }
+}
+

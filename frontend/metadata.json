@@ -1,0 +1,7 @@
+{
+  "name": "SkillBridge",
+  "description": "Skills, learning, mentorship and career opportunity platform for students, educators and industry",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
